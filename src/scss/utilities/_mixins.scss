@@ -1,4 +1,4 @@
-@use "./variables" as u;
+@use "./variables" as v;
 
 // Flexbox
 
@@ -11,13 +11,13 @@
 // Media queries
 
 @mixin tablet {
-    @media (min-width: u.$breakpoint-tablet) {
+    @media (min-width: v.$breakpoint-tablet) {
         @content;
     }
 }
 
 @mixin desktop {
-    @media (min-width: u.$breakpoint-desktop) {
+    @media (min-width: v.$breakpoint-desktop) {
         @content;
     }
 }
