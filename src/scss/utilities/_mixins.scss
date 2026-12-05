@@ -1,0 +1,23 @@
+@use "./utilities/" as u;
+
+// Flexbox
+
+@mixin flex-layout($justify: cemter, $align: cemter) {
+	display: flex;
+	justify-content: $justify;
+	align-items: $align;
+}
+
+// Media queries
+
+@mixin tablet {
+    @media (min-width: u.$breakpoint-tablet) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: u.$breakpoint-desktop) {
+        @content;
+    }
+}

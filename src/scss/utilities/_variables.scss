@@ -1,0 +1,39 @@
+// Colors
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-primary: #111111;
+$color-text: #2e2e2d;
+$color-light-gray: #e4e6e5;
+$color-warm-gray: #dbd9d7;
+$color-gray: #c4c4c4;
+$color-border: #c3c2c1;
+
+// Taypography - Font families
+
+$font-primary: 'Source Serit 4', serif;
+$font-secondary: 'Inter', sans-serif;
+
+// Font weights 
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Font sizes 
+
+$font-size-sm: 0.75rem;
+$font-size-xl: 1.5rem;
+$font-size-2xl: 1.75rem;
+
+// Spacing 
+
+$spacing-xs: 4px;
+$spacing-sm: 12px;
+$spacing-md: 16px;
+
+// Breakpoints
+
+$breakpoint-tablet: 600px;
+$breakpoint-desktop: 1024px;
