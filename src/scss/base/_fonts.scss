@@ -1,0 +1,13 @@
+@use '../utilities/mixins' as m;
+
+// Inter
+
+@include m.font-face('Inter', 400, 'inter-v20-latin-regular');
+@include m.font-face('Inter', 500, 'inter-v20-latin-500');
+@include m.font-face('Inter', 600, 'inter-v20-latin-600');
+@include m.font-face('Inter', 700, 'inter-v20-latin-700');
+
+// Source Serif 4
+
+@include m.font-face('Source Serif 4', 400, 'source-serif-4-v15-latin-regular');
+
