@@ -2,7 +2,7 @@
 
 // Flexbox
 
-@mixin flex-layout($justify: cemter, $align: cemter) {
+@mixin flex-layout($justify: center, $align: center) {
 	display: flex;
 	justify-content: $justify;
 	align-items: $align;

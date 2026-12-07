@@ -12,9 +12,20 @@
 
 <body>
     <header class="header">
-        <div class="announcement-bar"></div>
+        <div class="announcement-bar">
+            <p class="announcement-bar__text">Free Shipping on Performance Seating</p>
+        </div>
 
-        <nav class="navigation"></nav>
+        <nav class="navigation">
+            <div class="navigation__inner container">
+                <button class="navigation__toggle" type="button" aria-label="Open menu">
+                    <img class="navigation__icon" src="./src/assets/icons/menu.svg" alt="">
+                </button>
+                <a class="navigation__logo" href="./">
+                    <img class="navigation__logo-image" src="./src/assets/images/logo.svg" alt="Elm&Oak">
+                </a>
+            </div>
+        </nav>
     </header>
     <main>
         <section class="hero"></section>
