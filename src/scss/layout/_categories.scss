@@ -1,0 +1,19 @@
+@use '../utilities' as u;
+
+.categories {
+    padding-top: 34px;
+
+    &__title {
+        font-size: u.$font-size-xl;
+        line-height: 1.2;
+        text-align: center;
+        color: u.$color-primary;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: u.$spacing-md u.$spacing-sm;
+        margin-top: 22px;
+    }
+}
