@@ -1,0 +1,17 @@
+@use '../utilities' as u;
+
+.brand-statement {
+	padding-block: u.$spacing-xl;
+
+	&__text {
+		max-width: 260px;
+		margin-inline: auto;
+		font-family: u.$font-primary;
+		font-weight: u.$font-weight-regular;
+		font-style: italic;
+		font-size: u.$font-size-2xl;
+		line-height: 1.4;
+		text-align: center;
+		color: u.$color-primary;
+	}
+}

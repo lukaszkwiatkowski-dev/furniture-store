@@ -24,10 +24,10 @@
 
 // Font face 
 
-@mixin font-face($family, $weight, $file) {
+@mixin font-face($family, $weight, $file, $style: normal) {
     @font-face {
         font-family: $family;
-        font-style: normal;
+        font-style: $style;
         font-weight: $weight;
         font-display: swap;
         src: url('../../assets/fonts/#{$file}.woff2') format('woff2');
