@@ -1,0 +1,42 @@
+@use '../utilities' as u;
+
+.inspired-spaces {
+	padding-top: u.$spacing-xl;
+
+	&__visual {
+		position: relative;
+		margin-top: 24px;
+	}
+
+	&__image {
+		width: 100%;
+	}
+
+	&__dot {
+		position: absolute;
+		width: 8px;
+		height: 8px;
+		background-color: u.$color-white;
+		border-radius: 50%;
+
+		&--1 {
+			top: 19.55%;
+			left: 25%;
+		}
+
+		&--2 {
+			top: 23.18%;
+			left: 64.06%;
+		}
+
+		&--3 {
+			top: 73.18%;
+			left: 23.44%;
+		}
+
+		&--4 {
+			top: 75.45%;
+			left: 16.88%;
+		}
+	}
+}
