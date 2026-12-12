@@ -1,6 +1,6 @@
-@use '../utilities' as u;
+@use '../utilities' as u; 
 
-.new-release {
+.feature-section {
 	&__inner {
 		display: flex;
 		flex-direction: column;
