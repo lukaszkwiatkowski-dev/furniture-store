@@ -1,0 +1,17 @@
+@use '../utilities' as u;
+
+.best-sellers {
+	padding-top: u.$spacing-xl;
+
+	&__list {
+		display: flex;
+		gap: 9px;
+		margin-top: 24px;
+		padding-inline: 11px;
+		overflow-x: auto;
+
+		.product-card {
+			flex: 0 0 196px;
+		}
+	}
+}
