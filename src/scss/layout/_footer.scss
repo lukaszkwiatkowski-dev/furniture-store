@@ -1,0 +1,65 @@
+@use '../utilities' as u;
+
+.footer {
+    margin-top: u.$spacing-md;
+    padding-block: u.$spacing-24 u.$spacing-lg;
+    background-color: u.$color-black;
+    color: u.$color-white;
+    font-size: u.$font-size-sm;
+    line-height: 1.3;
+    letter-spacing: 0.0167em;
+
+    &__navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: u.$spacing-24 28px;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
+    }
+
+    &__heading {
+        font-family: inherit;
+        font-size: inherit;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
+    }
+
+    &__socials {
+        @include u.flex-layout(flex-start);
+        gap: 30px;
+        margin-top: u.$spacing-lg;
+    }
+
+    &__social-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    &__bottom {
+        margin-top: u.$spacing-24;
+        padding-top: u.$spacing-24;
+        border-top: 1px solid u.$color-border;
+    }
+
+    &__legal {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
+    }
+
+    &__credit {
+        margin-top: u.$spacing-md;
+    }
+
+    &__copyright {
+        margin-top: u.$spacing-md;
+    }
+}
