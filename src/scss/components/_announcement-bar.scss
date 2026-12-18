@@ -1,25 +1,25 @@
 @use '../utilities' as u;
 
 .announcement-bar {
-    width: 100%;
-    min-height: 40px;
-    background-color: u.$color-black;
-    color: u.$color-white;
-    @include u.flex-layout;
+	width: 100%;
+	min-height: 40px;
+	background-color: u.$color-black;
+	color: u.$color-white;
+	@include u.flex-layout;
 
-    &__text {
-        font-size: 0.625rem;
-        line-height: 0.9;
-        letter-spacing: 0.083em;
-        text-align: center;
+	&__text {
+		font-size: 0.625rem;
+		line-height: 0.9;
+		letter-spacing: 0.083em;
+		text-align: center;
 
-        &::after {
-            content: "";
-            display: block;
-            width: 100%;
-            height: 1px;
-            margin-top: u.$spacing-xs;
-            background-color: currentColor;
-        }
-    }
+		&::after {
+			content: '';
+			display: block;
+			width: 100%;
+			height: 1px;
+			margin-top: u.$spacing-4;
+			background-color: currentColor;
+		}
+	}
 }

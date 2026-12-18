@@ -1,12 +1,12 @@
 @use '../utilities' as u;
 
 .designers {
-    padding-top: 23px;
+	padding-top: 23px;
 
-    &__grid {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: u.$spacing-md;
-        margin-top: 36px;
-    }
+	&__grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: u.$spacing-16;
+		margin-top: 36px;
+	}
 }

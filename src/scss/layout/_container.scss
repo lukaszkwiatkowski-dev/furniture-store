@@ -1,12 +1,12 @@
 @use '../utilities' as u;
 
 .container {
-    width: 100%;
-    max-width: u.$container-max-width;
-    margin-inline: auto;
-    padding-inline: u.$spacing-md;
+	width: 100%;
+	max-width: u.$container-max-width;
+	margin-inline: auto;
+	padding-inline: u.$spacing-16;
 
-    @include u.desktop {
-        padding-inline: u.$spacing-lg;
-    }
+	@include u.desktop {
+		padding-inline: u.$spacing-20;
+	}
 }

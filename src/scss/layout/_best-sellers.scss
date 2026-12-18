@@ -1,7 +1,7 @@
 @use '../utilities' as u;
 
 .best-sellers {
-	padding-top: u.$spacing-xl;
+	padding-top: u.$spacing-32;
 
 	&__list {
 		display: flex;

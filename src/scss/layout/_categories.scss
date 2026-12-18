@@ -1,12 +1,12 @@
 @use '../utilities' as u;
 
 .categories {
-    padding-top: 34px;
+	padding-top: 34px;
 
-    &__grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: u.$spacing-md u.$spacing-sm;
-        margin-top: 22px;
-    }
+	&__grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: u.$spacing-16 u.$spacing-12;
+		margin-top: 22px;
+	}
 }

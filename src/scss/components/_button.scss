@@ -1,20 +1,20 @@
 @use '../utilities' as u;
 
 .button {
-    @include u.flex-layout;
+	@include u.flex-layout;
 
-    min-height: 33px;
-    padding-inline: u.$spacing-sm;
-    background-color: u.$color-primary;
-    color: u.$color-white;
-    font-size: u.$font-size-sm;
-    font-weight: u.$font-weight-regular;
-    line-height: 1.5;
-    letter-spacing: 0.069em;
-    text-align: center;
+	min-height: 33px;
+	padding-inline: u.$spacing-12;
+	background-color: u.$color-primary;
+	color: u.$color-white;
+	font-size: u.$font-size-sm;
+	font-weight: u.$font-weight-regular;
+	line-height: 1.5;
+	letter-spacing: 0.069em;
+	text-align: center;
 
-    &--large {
-        min-width: 150px;
-        min-height: 38px;
-    }
+	&--large {
+		min-width: 150px;
+		min-height: 38px;
+	}
 }
