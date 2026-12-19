@@ -22,4 +22,13 @@
 			background-color: currentColor;
 		}
 	}
+
+	@include u.tablet {
+		min-height: 44px;
+
+		&__text {
+			font-size: u.$font-size-sm;
+			letter-spacing: 0.069em;
+		}
+	}
 }
