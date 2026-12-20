@@ -8,5 +8,9 @@
 		grid-template-columns: repeat(2, 1fr);
 		gap: u.$spacing-16 u.$spacing-12;
 		margin-top: 22px;
+
+		@include u.tablet {
+			gap: 22px u.$spacing-16;
+		}
 	}
 }

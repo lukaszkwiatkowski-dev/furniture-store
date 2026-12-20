@@ -5,6 +5,10 @@
 	flex-direction: column;
 	gap: u.$spacing-12;
 
+	@include u.tablet {
+		gap: 14px;
+	}
+
 	&__image {
 		width: 100%;
 	}

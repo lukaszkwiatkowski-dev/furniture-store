@@ -6,6 +6,11 @@
 	text-align: center;
 	color: u.$color-primary;
 
+	@include u.tablet {
+		font-size: 2rem;
+		line-height: 1.4;
+	}
+
 	&--relaxed {
 		line-height: 1.3;
 	}
