@@ -9,8 +9,17 @@
     background-repeat: no-repeat;
     @include u.flex-layout;
 
+    @include u.tablet {
+        min-height: 380px;
+        background-image: url('../../assets/images/hero/hero-tablet.webp');
+    }
+
     &__inner {
         padding-inline: 26px;
+
+        @include u.tablet {
+            padding-inline: 35px;
+        }
     }
 
     &__content {
@@ -18,12 +27,21 @@
         flex-direction: column;
         gap: 8px;
         max-width: 112px;
+
+        @include u.tablet {
+            gap: u.$spacing-16;
+            max-width: 136px;
+        }
     }
 
     &__title {
         font-size: u.$font-size-xl;
         line-height: 1.3;
         color: u.$color-primary;
+
+        @include u.tablet {
+            font-size: u.$font-size-2xl;
+        }
     }
 
 }
