@@ -5,6 +5,11 @@
 		display: flex;
 		flex-direction: column;
 		gap: u.$spacing-20;
+
+		@include u.tablet {
+			padding-inline: 40px;
+			gap: 40px;
+		}
 	}
 
 	&__image {
@@ -22,6 +27,10 @@
 		display: flex;
 		flex-direction: column;
 		gap: 8px;
+
+		@include u.tablet {
+			gap: u.$spacing-12;
+		}
 	}
 
 	&__title {
@@ -35,6 +44,11 @@
 		line-height: 1.3;
 		letter-spacing: 0.0167em;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			line-height: 1.4;
+			letter-spacing: 0.0333em;
+		}
 	}
 
 	&__description {
@@ -43,5 +57,9 @@
 		line-height: 1.4;
 		letter-spacing: 0.069em;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			line-height: 1.5;
+		}
 	}
 }
