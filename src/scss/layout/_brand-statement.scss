@@ -3,6 +3,10 @@
 .brand-statement {
 	padding-block: u.$spacing-32;
 
+	@include u.tablet {
+		padding-block: 61px;
+	}
+
 	&__text {
 		max-width: 260px;
 		margin-inline: auto;
@@ -13,5 +17,10 @@
 		line-height: 1.4;
 		text-align: center;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			max-width: 520px;
+			font-size: 2rem;
+		}
 	}
 }
