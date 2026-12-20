@@ -9,6 +9,5 @@
 
 // Source Serif 4
 
-@include m.font-face('Source Serif 4', 400, 'source-serif-4-v15-latin-regular');
-@include m.font-face('Source Serif 4', 400, 'source-serif-4-v15-latin-italic', italic);
-
+@include m.font-face('Source Serif 4', 200 900, 'source-serif-4-variable-regular');
+@include m.font-face('Source Serif 4', 200 900, 'source-serif-4-variable-italic', italic);
