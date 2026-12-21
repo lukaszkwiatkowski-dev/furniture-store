@@ -3,6 +3,10 @@
 .best-sellers {
 	padding-top: u.$spacing-32;
 
+	@include u.tablet {
+		padding-top: 53px;
+	}
+
 	&__list {
 		display: flex;
 		gap: 9px;
@@ -10,8 +14,18 @@
 		padding-inline: 11px;
 		overflow-x: auto;
 
+		@include u.tablet {
+			gap: u.$spacing-12;
+			margin-top: u.$spacing-32;
+			padding-inline: u.$spacing-16;
+		}
+
 		.product-card {
 			flex: 0 0 196px;
+
+			@include u.tablet {
+				flex-basis: 252px;
+			}
 		}
 	}
 }

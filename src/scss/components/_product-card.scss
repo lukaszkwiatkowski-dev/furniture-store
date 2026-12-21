@@ -1,32 +1,40 @@
 @use '../utilities' as u;
 
 .product-card {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
 
-    &__image {
-        width: 100%;
-    }
+	@include u.tablet {
+		gap: 7px;
+	}
 
-    &__info {
-        display: flex;
-        flex-direction: column;
-        gap: 2px;
-    }
+	&__image {
+		width: 100%;
+	}
 
-    &__name {
-        font-size: u.$font-size-sm;
-        line-height: 1.6;
-        letter-spacing: 0.055em;
-        color: u.$color-primary;
-    }
+	&__info {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
 
-    &__price {
-        font-size: u.$font-size-sm;
-        font-weight: u.$font-weight-bold;
-        line-height: 1.2;
-        letter-spacing: 0.012em;
-        color: u.$color-primary;
-    }
+		@include u.tablet {
+			gap: 3px;
+		}
+	}
+
+	&__name {
+		font-size: u.$font-size-sm;
+		line-height: 1.6;
+		letter-spacing: 0.055em;
+		color: u.$color-primary;
+	}
+
+	&__price {
+		font-size: u.$font-size-sm;
+		font-weight: u.$font-weight-bold;
+		line-height: 1.2;
+		letter-spacing: 0.012em;
+		color: u.$color-primary;
+	}
 }
