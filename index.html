@@ -113,12 +113,17 @@
         <section class="inspired-spaces">
             <div class="container">
                 <h2 class="section-title">Inspired Spaces</h2>
+                <span class="inspired-spaces__discover">DISCOVER</span>
             </div>
 
             <div class="inspired-spaces__visual">
-                <img class="inspired-spaces__image"
-                    src="./src/assets/images/inspired-spaces/inspired-spaces-mobile.webp"
-                    alt="Dining room with green chairs, a dining table and plants">
+                <picture>
+                    <source media="(min-width: 600px)"
+                        srcset="./src/assets/images/inspired-spaces/inspired-spaces-tablet.webp">
+                    <img class="inspired-spaces__image"
+                        src="./src/assets/images/inspired-spaces/inspired-spaces-mobile.webp"
+                        alt="Dining room with green chairs, a dining table and plants">
+                </picture>
                 <span class="inspired-spaces__dot inspired-spaces__dot--1" aria-hidden="true"></span>
                 <span class="inspired-spaces__dot inspired-spaces__dot--2" aria-hidden="true"></span>
                 <span class="inspired-spaces__dot inspired-spaces__dot--3" aria-hidden="true"></span>

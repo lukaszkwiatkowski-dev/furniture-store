@@ -3,9 +3,42 @@
 .inspired-spaces {
 	padding-top: u.$spacing-32;
 
+	@include u.tablet {
+		padding-top: 50px;
+	}
+
+	&__discover {
+		display: none;
+
+		@include u.tablet {
+			display: block;
+			width: fit-content;
+			margin-inline: auto;
+			margin-top: 10px;
+			font-size: 0.875rem;
+			line-height: 1.2857;
+			letter-spacing: 0.0593em;
+			color: u.$color-primary;
+
+			&::after {
+				content: '';
+				display: block;
+				width: 100%;
+				height: 1px;
+				margin-top: u.$spacing-4;
+				background-color: currentColor;
+			}
+		}
+	}
+
 	&__visual {
 		position: relative;
 		margin-top: 24px;
+
+		@include u.tablet {
+			margin-top: u.$spacing-32;
+			margin-inline: u.$spacing-20;
+		}
 	}
 
 	&__image {
@@ -19,24 +52,49 @@
 		background-color: u.$color-white;
 		border-radius: 50%;
 
+		@include u.tablet {
+			width: u.$spacing-12;
+			height: u.$spacing-12;
+		}
+
 		&--1 {
 			top: 19.55%;
 			left: 25%;
+
+			@include u.tablet {
+				top: 20.94%;
+				left: 26.25%;
+			}
 		}
 
 		&--2 {
 			top: 23.18%;
 			left: 64.06%;
+
+			@include u.tablet {
+				top: 19.06%;
+				left: 62.68%;
+			}
 		}
 
 		&--3 {
 			top: 73.18%;
 			left: 23.44%;
+
+			@include u.tablet {
+				top: 70.31%;
+				left: 22.86%;
+			}
 		}
 
 		&--4 {
 			top: 75.45%;
 			left: 16.88%;
+
+			@include u.tablet {
+				top: 74.06%;
+				left: 16.96%;
+			}
 		}
 	}
 }
