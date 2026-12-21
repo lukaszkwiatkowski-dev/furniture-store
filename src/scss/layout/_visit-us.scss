@@ -2,4 +2,8 @@
 
 .visit-us {
 	padding-top: u.$spacing-32;
+
+	@include u.tablet {
+		padding-top: 50px;
+	}
 }
