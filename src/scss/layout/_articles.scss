@@ -3,12 +3,26 @@
 .articles {
 	padding-top: u.$spacing-32;
 
+	@include u.tablet {
+		padding-top: 50px;
+
+		.section-title {
+			font-size: u.$font-size-xl;
+			max-width: 283px;
+			margin-inline: auto;
+		}
+	}
+
 	&__header {
 		display: flex;
 		flex-direction: column;
 		gap: u.$spacing-16;
 		max-width: 272px;
 		margin-inline: auto;
+
+		@include u.tablet {
+			max-width: 568px;
+		}
 	}
 
 	&__intro {
@@ -25,5 +39,11 @@
 		grid-template-columns: 1fr;
 		gap: u.$spacing-16;
 		margin-top: u.$spacing-32;
+
+		@include u.tablet {
+			grid-template-columns: repeat(2, 1fr);
+			gap: u.$spacing-24 u.$spacing-16;
+			margin-top: 50px;
+		}
 	}
 }

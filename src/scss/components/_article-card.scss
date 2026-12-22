@@ -5,6 +5,10 @@
 	flex-direction: column;
 	gap: 8px;
 
+	@include u.tablet {
+		gap: 10px;
+	}
+
 	&__image {
 		width: 100%;
 	}
@@ -21,6 +25,10 @@
 		font-weight: u.$font-weight-semibold;
 		line-height: 1.2;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			line-height: 1.4;
+		}
 	}
 
 	&__description {
@@ -28,5 +36,10 @@
 		line-height: 1.3;
 		letter-spacing: 0.0167em;
 		color: u.$color-text;
+
+		@include u.tablet {
+			line-height: 1.4;
+			letter-spacing: 0.0333em;
+		}
 	}
 }
