@@ -1,65 +1,108 @@
 @use '../utilities' as u;
 
 .footer {
-	margin-top: u.$spacing-16;
-	padding-block: u.$spacing-24 u.$spacing-20;
-	background-color: u.$color-black;
-	color: u.$color-white;
-	font-size: u.$font-size-sm;
-	line-height: 1.3;
-	letter-spacing: 0.0167em;
+    margin-top: u.$spacing-16;
+    padding-block: u.$spacing-24 u.$spacing-20;
+    background-color: u.$color-black;
+    color: u.$color-white;
+    font-size: u.$font-size-sm;
+    line-height: 1.3;
+    letter-spacing: 0.0167em;
 
-	&__navigation {
-		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: u.$spacing-24 28px;
-	}
+    @include u.tablet {
+        padding-block: u.$spacing-24 u.$spacing-8;
+        line-height: 1.4;
+        letter-spacing: 0.0333em;
 
-	&__group {
-		display: flex;
-		flex-direction: column;
-		gap: u.$spacing-8;
-	}
+        .container {
+            padding-inline: u.$spacing-24;
+        }
+    }
 
-	&__heading {
-		font-family: inherit;
-		font-size: inherit;
-	}
+    &__navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: u.$spacing-24 28px;
 
-	&__list {
-		display: flex;
-		flex-direction: column;
-		gap: u.$spacing-8;
-	}
+        @include u.tablet {
+            grid-template-columns: repeat(3, auto);
+            justify-content: space-between;
+        }
+    }
 
-	&__socials {
-		@include u.flex-layout(flex-start);
-		gap: 30px;
-		margin-top: u.$spacing-20;
-	}
+    &__group,
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
 
-	&__social-icon {
-		width: 20px;
-		height: 20px;
-	}
+        @include u.tablet {
+            gap: u.$spacing-12;
+        }
+    }
 
-	&__bottom {
-		margin-top: u.$spacing-24;
-		padding-top: u.$spacing-24;
-		border-top: 1px solid u.$color-border;
-	}
+    &__heading {
+        font-family: inherit;
+        font-size: inherit;
+    }
 
-	&__legal {
-		display: flex;
-		flex-direction: column;
-		gap: u.$spacing-8;
-	}
+    &__socials {
+        @include u.flex-layout(flex-start);
+        gap: 30px;
+        margin-top: u.$spacing-20;
 
-	&__credit {
-		margin-top: u.$spacing-16;
-	}
+        @include u.tablet {
+            margin-top: 44px;
+        }
+    }
 
-	&__copyright {
-		margin-top: u.$spacing-16;
-	}
+    &__social-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    &__bottom {
+        margin-top: u.$spacing-24;
+        padding-top: u.$spacing-24;
+        border-top: 1px solid u.$color-border;
+
+        @include u.tablet {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-top: u.$spacing-32;
+            padding-top: u.$spacing-20;
+            row-gap: u.$spacing-24;
+        }
+    }
+
+    &__legal {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
+
+        @include u.tablet {
+            flex-direction: row;
+            flex-wrap: wrap;
+            flex-basis: 100%;
+            gap: u.$spacing-32;
+        }
+    }
+
+    &__credit {
+        margin-top: u.$spacing-16;
+
+        @include u.tablet {
+            margin-top: 0;
+            margin-right: 64px;
+        }
+    }
+
+    &__copyright {
+        margin-top: u.$spacing-16;
+
+        @include u.tablet {
+            margin-top: 0;
+        }
+    }
 }
