@@ -7,15 +7,32 @@
 	padding: u.$spacing-16;
 	background-color: rgba(u.$color-light-gray, 0.5);
 
+	@include u.tablet {
+		gap: 46px;
+		padding: u.$spacing-24;
+	}
+
+	picture {
+		flex-shrink: 0;
+	}
+
 	&__image {
 		width: 100px;
-		flex-shrink: 0;
+
+		@include u.tablet {
+			width: 240px;
+		}
 	}
 
 	&__content {
 		display: flex;
 		flex-direction: column;
 		gap: u.$spacing-4;
+
+		@include u.tablet {
+			align-self: flex-end;
+			margin-bottom: 37px;
+		}
 	}
 
 	&__label {
@@ -23,11 +40,20 @@
 		line-height: 1.3;
 		letter-spacing: 0.0167em;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			line-height: 1.4;
+			letter-spacing: 0.0333em;
+		}
 	}
 
 	&__name {
 		font-size: 1.375rem;
 		line-height: 1.3;
 		color: u.$color-primary;
+
+		@include u.tablet {
+			font-size: u.$font-size-2xl;
+		}
 	}
 }

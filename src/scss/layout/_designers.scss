@@ -3,10 +3,22 @@
 .designers {
 	padding-top: 23px;
 
+	@include u.tablet {
+		padding-top: 50px;
+
+		.section-title {
+			font-size: u.$font-size-2xl;
+		}
+	}
+
 	&__grid {
 		display: grid;
 		grid-template-columns: 1fr;
 		gap: u.$spacing-16;
 		margin-top: 36px;
+
+		@include u.tablet {
+			margin-top: u.$spacing-32;
+		}
 	}
 }
