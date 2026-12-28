@@ -1,47 +1,65 @@
 @use '../utilities' as u;
 
 .hero {
-    width: 100%;
-    min-height: 216px;
-    background-image: url('../../assets/images/hero/hero-mobile.webp');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    @include u.flex-layout;
+	width: 100%;
+	min-height: 216px;
+	background-image: url('../../assets/images/hero/hero-mobile.webp');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	@include u.flex-layout;
 
-    @include u.tablet {
-        min-height: 380px;
-        background-image: url('../../assets/images/hero/hero-tablet.webp');
-    }
+	@include u.tablet {
+		min-height: 380px;
+		background-image: url('../../assets/images/hero/hero-tablet.webp');
+	}
 
-    &__inner {
-        padding-inline: 26px;
+	@include u.desktop {
+		min-height: 606px;
+		background-image: url('../../assets/images/hero/hero-desktop.webp');
+	}
 
-        @include u.tablet {
-            padding-inline: 35px;
-        }
-    }
+	&__inner {
+		padding-inline: 26px;
 
-    &__content {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-        max-width: 112px;
+		@include u.tablet {
+			padding-inline: 35px;
+		}
 
-        @include u.tablet {
-            gap: u.$spacing-16;
-            max-width: 136px;
-        }
-    }
+		@include u.desktop {
+			padding-inline: 70px;
+		}
+	}
 
-    &__title {
-        font-size: u.$font-size-xl;
-        line-height: 1.3;
-        color: u.$color-primary;
+	&__content {
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+		max-width: 112px;
 
-        @include u.tablet {
-            font-size: u.$font-size-2xl;
-        }
-    }
+		@include u.tablet {
+			gap: u.$spacing-16;
+			max-width: 136px;
+		}
 
+		@include u.desktop {
+			max-width: 150px;
+			gap: u.$spacing-24;
+		}
+	}
+
+	&__title {
+		font-size: u.$font-size-xl;
+		line-height: 1.3;
+		color: u.$color-primary;
+
+		@include u.tablet {
+			font-size: u.$font-size-2xl;
+		}
+
+		@include u.desktop {
+			font-size: 2.5rem;
+			line-height: 1.2;
+		}
+	}
 }
