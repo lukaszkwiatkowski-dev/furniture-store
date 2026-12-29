@@ -1,65 +1,89 @@
 @use '../utilities' as u;
 
 .hero {
-	width: 100%;
-	min-height: 216px;
-	background-image: url('../../assets/images/hero/hero-mobile.webp');
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	@include u.flex-layout;
+    position: relative;
+    width: 100%;
+    min-height: 216px;
+    background-image: url('../../assets/images/hero/hero-mobile.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
-	@include u.tablet {
-		min-height: 380px;
-		background-image: url('../../assets/images/hero/hero-tablet.webp');
-	}
+    @include u.flex-layout;
 
-	@include u.desktop {
-		min-height: 606px;
-		background-image: url('../../assets/images/hero/hero-desktop.webp');
-	}
+    @include u.tablet {
+        min-height: 380px;
+        background-image: url('../../assets/images/hero/hero-tablet.webp');
+    }
 
-	&__inner {
-		padding-inline: 26px;
+    @include u.desktop {
+        min-height: 606px;
+        background-image: url('../../assets/images/hero/hero-desktop.webp');
+    }
 
-		@include u.tablet {
-			padding-inline: 35px;
-		}
+    &::before {
+        content: '';
+        position: absolute;
+        inset-block: 0;
+        left: 0;
+        width: 164px;
+        backdrop-filter: blur(20.76px);
 
-		@include u.desktop {
-			padding-inline: 70px;
-		}
-	}
+        @include u.tablet {
+            width: 205px;
+        }
 
-	&__content {
-		display: flex;
-		flex-direction: column;
-		gap: 8px;
-		max-width: 112px;
+        @include u.desktop {
+            $blur-width: 290px;
 
-		@include u.tablet {
-			gap: u.$spacing-16;
-			max-width: 136px;
-		}
+            min-width: $blur-width;
+            width: calc($blur-width + (100% - u.$container-max-width) / 2);
+        }
+    }
 
-		@include u.desktop {
-			max-width: 150px;
-			gap: u.$spacing-24;
-		}
-	}
+    &__inner {
+        position: relative;
+        z-index: 1;
+        padding-inline: 26px;
 
-	&__title {
-		font-size: u.$font-size-xl;
-		line-height: 1.3;
-		color: u.$color-primary;
+        @include u.tablet {
+            padding-inline: 35px;
+        }
 
-		@include u.tablet {
-			font-size: u.$font-size-2xl;
-		}
+        @include u.desktop {
+            padding-inline: 70px;
+        }
+    }
 
-		@include u.desktop {
-			font-size: 2.5rem;
-			line-height: 1.2;
-		}
-	}
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
+        max-width: 112px;
+
+        @include u.tablet {
+            gap: u.$spacing-16;
+            max-width: 136px;
+        }
+
+        @include u.desktop {
+            gap: u.$spacing-24;
+            max-width: 150px;
+        }
+    }
+
+    &__title {
+        font-size: u.$font-size-xl;
+        line-height: 1.3;
+        color: u.$color-primary;
+
+        @include u.tablet {
+            font-size: u.$font-size-2xl;
+        }
+
+        @include u.desktop {
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+    }
 }
