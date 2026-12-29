@@ -6,4 +6,8 @@
 	@include u.tablet {
 		padding-top: 50px;
 	}
+
+	@include u.desktop {
+		padding-top: 70px;
+	}
 }
