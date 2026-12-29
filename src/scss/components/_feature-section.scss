@@ -1,65 +1,103 @@
 @use '../utilities' as u;
 
 .feature-section {
-	&__inner {
-		display: flex;
-		flex-direction: column;
-		gap: u.$spacing-20;
+    &__inner {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-20;
 
-		@include u.tablet {
-			padding-inline: 40px;
-			gap: 40px;
-		}
-	}
+        @include u.tablet {
+            padding-inline: 40px;
+            gap: 40px;
+        }
 
-	&__image {
-		width: 100%;
-	}
+        @include u.desktop {
+            max-width: 1220px;
+            padding-inline: u.$spacing-20;
+            flex-direction: row;
+            align-items: center;
+            gap: 100px;
 
-	&__content {
-		display: flex;
-		flex-direction: column;
-		align-items: flex-start;
-		gap: u.$spacing-16;
-	}
+            > picture {
+                flex-basis: 660px;
+                min-width: 0;
+            }
+        }
+    }
 
-	&__heading {
-		display: flex;
-		flex-direction: column;
-		gap: 8px;
+    &--reverse {
+        @include u.desktop {
+            .feature-section__inner {
+                flex-direction: row-reverse;
+            }
+        }
+    }
 
-		@include u.tablet {
-			gap: u.$spacing-12;
-		}
-	}
+    &__image {
+        width: 100%;
+    }
 
-	&__title {
-		font-size: u.$font-size-xl;
-		line-height: 1.3;
-		color: u.$color-primary;
-	}
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: u.$spacing-16;
 
-	&__label {
-		font-size: u.$font-size-sm;
-		line-height: 1.3;
-		letter-spacing: 0.0167em;
-		color: u.$color-primary;
+        @include u.desktop {
+            flex-basis: 420px;
+            min-width: 0;
+            gap: u.$spacing-24;
+        }
+    }
 
-		@include u.tablet {
-			line-height: 1.4;
-			letter-spacing: 0.0333em;
-		}
-	}
+    &__heading {
+        display: flex;
+        flex-direction: column;
+        gap: u.$spacing-8;
 
-	&__description {
-		font-family: u.$font-primary;
-		font-size: u.$font-size-sm;
-		line-height: 1.4;
-		letter-spacing: 0.069em;
-		color: u.$color-primary;
+        @include u.desktop {
+            gap: u.$spacing-16;
+        }
+    }
 
-		@include u.tablet {
-			line-height: 1.5;
-		}
-	}
+    &__title {
+        font-size: u.$font-size-xl;
+        line-height: 1.3;
+        color: u.$color-primary;
+
+        @include u.desktop {
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+    }
+
+    &__label {
+        font-size: u.$font-size-sm;
+        line-height: 1.3;
+        letter-spacing: 0.0167em;
+        color: u.$color-primary;
+
+        @include u.tablet {
+            line-height: 1.4;
+            letter-spacing: 0.0333em;
+        }
+    }
+
+    &__description {
+        font-family: u.$font-primary;
+        font-size: u.$font-size-sm;
+        line-height: 1.4;
+        letter-spacing: 0.069em;
+        color: u.$color-primary;
+
+        @include u.tablet {
+            line-height: 1.5;
+        }
+
+        @include u.desktop {
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            letter-spacing: 0.0553em;
+        }
+    }
 }
