@@ -1,16 +1,31 @@
 @use '../utilities' as u;
 
 .categories {
-	padding-top: 34px;
+    padding-top: 34px;
 
-	&__grid {
-		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		gap: u.$spacing-16 u.$spacing-12;
-		margin-top: 22px;
+    @include u.tablet {
+        padding-top: 51px;
+    }
 
-		@include u.tablet {
-			gap: 22px u.$spacing-16;
-		}
-	}
+    @include u.desktop {
+        padding-top: 70px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 19px u.$spacing-12;
+        margin-top: 22px;
+
+        @include u.tablet {
+            gap: 22px u.$spacing-16;
+            margin-top: u.$spacing-32;
+        }
+
+        @include u.desktop {
+            grid-template-columns: repeat(4, 1fr);
+            gap: u.$spacing-16;
+            margin-top: 40px;
+        }
+    }
 }

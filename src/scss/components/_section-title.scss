@@ -1,17 +1,22 @@
 @use '../utilities' as u;
 
 .section-title {
-	font-size: u.$font-size-xl;
-	line-height: 1.2;
-	text-align: center;
-	color: u.$color-primary;
+    font-size: u.$font-size-xl;
+    line-height: 1.2;
+    text-align: center;
+    color: u.$color-primary;
 
-	@include u.tablet {
-		font-size: 2rem;
-		line-height: 1.4;
-	}
+    @include u.tablet {
+        font-size: 2rem;
+        line-height: 1.4;
+    }
 
-	&--relaxed {
-		line-height: 1.3;
-	}
+    @include u.desktop {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+
+    &--relaxed {
+        line-height: 1.3;
+    }
 }
