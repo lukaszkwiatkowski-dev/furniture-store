@@ -1,145 +1,164 @@
 @use '../utilities' as u;
 
 .footer {
-    margin-top: u.$spacing-16;
-    padding-block: u.$spacing-24 u.$spacing-20;
-    background-color: u.$color-black;
-    color: u.$color-white;
-    font-size: u.$font-size-sm;
-    line-height: 1.3;
-    letter-spacing: 0.0167em;
+	margin-top: u.$spacing-16;
+	padding-block: u.$spacing-24 u.$spacing-20;
+	background-color: u.$color-black;
+	color: u.$color-white;
+	font-size: u.$font-size-sm;
+	line-height: 1.3;
+	letter-spacing: 0.0167em;
 
-    @include u.tablet {
-        padding-block: u.$spacing-24 u.$spacing-8;
-        line-height: 1.4;
-        letter-spacing: 0.0333em;
+	a {
+		@media (hover: hover) {
+			&:hover {
+				text-decoration: underline;
+			}
+		}
 
-        .container {
-            padding-inline: u.$spacing-24;
-        }
-    }
+		&:focus-visible {
+			text-decoration: underline;
+		}
+	}
 
-    @include u.desktop {
-        margin-top: 0;
-        padding-block: u.$spacing-24 u.$spacing-32;
-        font-size: 0.875rem;
-        letter-spacing: 0.0286em;
+	@include u.tablet {
+		padding-block: u.$spacing-24 u.$spacing-8;
+		line-height: 1.4;
+		letter-spacing: 0.0333em;
 
-        .container {
-            padding-inline: u.$spacing-20;
-        }
-    }
+		.container {
+			padding-inline: u.$spacing-24;
+		}
+	}
 
-    &__navigation {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: u.$spacing-24 28px;
+	@include u.desktop {
+		margin-top: 0;
+		padding-block: u.$spacing-24 u.$spacing-32;
+		font-size: 0.875rem;
+		letter-spacing: 0.0286em;
 
-        @include u.tablet {
-            grid-template-columns: repeat(3, auto);
-            justify-content: space-between;
-        }
+		.container {
+			padding-inline: u.$spacing-20;
+		}
+	}
 
-        @include u.desktop {
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            max-width: 660px;
-        }
-    }
+	&__navigation {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: u.$spacing-24 28px;
 
-    &__group,
-    &__list {
-        display: flex;
-        flex-direction: column;
-        gap: u.$spacing-8;
+		@include u.tablet {
+			grid-template-columns: repeat(3, auto);
+			justify-content: space-between;
+		}
 
-        @include u.tablet {
-            gap: u.$spacing-12;
-        }
+		@include u.desktop {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			max-width: 660px;
+		}
+	}
 
-        @include u.desktop {
-            gap: u.$spacing-20;
-        }
-    }
+	&__group,
+	&__list {
+		display: flex;
+		flex-direction: column;
+		gap: u.$spacing-8;
 
-    &__heading {
-        font-family: inherit;
-        font-size: inherit;
-    }
+		@include u.tablet {
+			gap: u.$spacing-12;
+		}
 
-    &__socials {
-        @include u.flex-layout(flex-start);
-        gap: 30px;
-        margin-top: u.$spacing-20;
+		@include u.desktop {
+			gap: u.$spacing-20;
+		}
+	}
 
-        @include u.tablet {
-            margin-top: 44px;
-        }
+	&__heading {
+		font-family: inherit;
+		font-size: inherit;
+	}
 
-        @include u.desktop {
-            justify-content: flex-end;
-            margin-top: 68px;
-        }
-    }
+	&__socials {
+		@include u.flex-layout(flex-start);
+		gap: 30px;
+		margin-top: u.$spacing-20;
 
-    &__social-icon {
-        width: 20px;
-        height: 20px;
-    }
+		@include u.tablet {
+			margin-top: 44px;
+		}
 
-    &__bottom {
-        margin-top: u.$spacing-24;
-        padding-top: u.$spacing-24;
-        border-top: 1px solid u.$color-border;
+		@include u.desktop {
+			justify-content: flex-end;
+			margin-top: 68px;
+		}
+	}
 
-        @include u.tablet {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            margin-top: u.$spacing-32;
-            padding-top: u.$spacing-20;
-            row-gap: u.$spacing-24;
-        }
+	&__social-icon {
+		width: 20px;
+		height: 20px;
+		transition: opacity 250ms ease;
 
-        @include u.desktop {
-            margin-top: 40px;
-            padding-top: u.$spacing-32;
-        }
-    }
+		@media (hover: hover) {
+			&:hover {
+				opacity: 0.7;
+			}
+		}
+	}
 
-    &__legal {
-        display: flex;
-        flex-direction: column;
-        gap: u.$spacing-8;
+	&__bottom {
+		margin-top: u.$spacing-24;
+		padding-top: u.$spacing-24;
+		border-top: 1px solid u.$color-border;
 
-        @include u.tablet {
-            flex-direction: row;
-            flex-wrap: wrap;
-            flex-basis: 100%;
-            gap: u.$spacing-32;
-        }
+		@include u.tablet {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			margin-top: u.$spacing-32;
+			padding-top: u.$spacing-20;
+			row-gap: u.$spacing-24;
+		}
 
-        @include u.desktop {
-            flex-basis: auto;
-            margin-left: auto;
-            gap: 70px;
-            order: 1;
-        }
-    }
+		@include u.desktop {
+			margin-top: 40px;
+			padding-top: u.$spacing-32;
+		}
+	}
 
-    &__credit {
-        margin-top: u.$spacing-16;
+	&__legal {
+		display: flex;
+		flex-direction: column;
+		gap: u.$spacing-8;
 
-        @include u.tablet {
-            margin-top: 0;
-            margin-right: 64px;
-        }
-    }
+		@include u.tablet {
+			flex-direction: row;
+			flex-wrap: wrap;
+			flex-basis: 100%;
+			gap: u.$spacing-32;
+		}
 
-    &__copyright {
-        margin-top: u.$spacing-16;
+		@include u.desktop {
+			flex-basis: auto;
+			margin-left: auto;
+			gap: 70px;
+			order: 1;
+		}
+	}
 
-        @include u.tablet {
-            margin-top: 0;
-        }
-    }
+	&__credit {
+		margin-top: u.$spacing-16;
+
+		@include u.tablet {
+			margin-top: 0;
+			margin-right: 64px;
+		}
+	}
+
+	&__copyright {
+		margin-top: u.$spacing-16;
+
+		@include u.tablet {
+			margin-top: 0;
+		}
+	}
 }

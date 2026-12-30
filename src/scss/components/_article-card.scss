@@ -9,8 +9,19 @@
 		gap: 10px;
 	}
 
+	picture {
+		overflow: hidden;
+	}
+
 	&__image {
 		width: 100%;
+		transition: transform 250ms ease;
+
+		@media (hover: hover) {
+			&:hover {
+				transform: scale(1.03);
+			}
+		}
 	}
 
 	&__content {

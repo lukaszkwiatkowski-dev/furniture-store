@@ -27,6 +27,7 @@
 
 	&__image {
 		width: 100px;
+		transition: transform 250ms ease;
 
 		@include u.tablet {
 			width: 240px;
@@ -34,6 +35,12 @@
 
 		@include u.desktop {
 			width: 100%;
+		}
+
+		@media (hover: hover) {
+			&:hover {
+				transform: scale(1.03);
+			}
 		}
 	}
 

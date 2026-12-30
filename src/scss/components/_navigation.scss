@@ -52,6 +52,21 @@
 	&__list {
 		display: none;
 
+		a {
+			transition: color 250ms ease;
+
+			@media (hover: hover) {
+				&:hover {
+					color: u.$color-text;
+					text-decoration: underline;
+				}
+			}
+
+			&:focus-visible {
+				text-decoration: underline;
+			}
+		}
+
 		@include u.desktop {
 			display: flex;
 			align-items: center;

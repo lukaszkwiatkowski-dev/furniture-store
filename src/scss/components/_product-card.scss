@@ -10,11 +10,22 @@
 	}
 
 	@include u.desktop {
-        gap: 10px;
-    }
+		gap: 10px;
+	}
+
+	picture {
+		overflow: hidden;
+	}
 
 	&__image {
 		width: 100%;
+		transition: transform 250ms ease;
+
+		@media (hover: hover) {
+			&:hover {
+				transform: scale(1.03);
+			}
+		}
 	}
 
 	&__info {
@@ -27,8 +38,8 @@
 		}
 
 		@include u.desktop {
-            gap: u.$spacing-4;
-        }
+			gap: u.$spacing-4;
+		}
 	}
 
 	&__name {
@@ -38,9 +49,9 @@
 		color: u.$color-primary;
 
 		@include u.desktop {
-            font-size: 0.9375rem;
-            letter-spacing: 0.0553em;
-        }
+			font-size: 0.9375rem;
+			letter-spacing: 0.0553em;
+		}
 	}
 
 	&__price {
@@ -51,7 +62,7 @@
 		color: u.$color-primary;
 
 		@include u.desktop {
-            font-size: 0.875rem;
-        }
+			font-size: 0.875rem;
+		}
 	}
 }

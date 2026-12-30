@@ -1,39 +1,55 @@
 @use '../utilities' as u;
 
 .button {
-    @include u.flex-layout;
+	@include u.flex-layout;
 
-    min-height: 33px;
-    padding-inline: u.$spacing-12;
-    background-color: u.$color-primary;
-    color: u.$color-white;
-    font-size: u.$font-size-sm;
-    font-weight: u.$font-weight-regular;
-    line-height: 1.5;
-    letter-spacing: 0.069em;
-    text-align: center;
+	min-height: 33px;
+	padding-inline: u.$spacing-12;
+	background-color: u.$color-primary;
+	color: u.$color-white;
+	font-size: u.$font-size-sm;
+	font-weight: u.$font-weight-regular;
+	line-height: 1.5;
+	letter-spacing: 0.069em;
+	text-align: center;
+	transition:
+		background-color 250ms ease,
+		color 250ms ease;
 
-    &--large {
-        min-width: 150px;
-        min-height: 38px;
+	@media (hover: hover) {
+		&:hover {
+			background-color: u.$color-warm-gray;
+			color: u.$color-primary;
+		}
+	}
 
-        @include u.tablet {
-            font-size: 0.875rem;
-            line-height: 1.2857;
-            letter-spacing: 0.0593em;
-        }
-    }
+	&:focus-visible {
+		outline: 2px solid u.$color-primary;
+		outline-offset: 3px;
+		box-shadow: 0 0 0 3px u.$color-white;
+	}
 
-    &--hero {
-        @include u.tablet {
-            min-height: 36px;
-            font-size: 0.875rem;
-            line-height: 1.286;
-            letter-spacing: 0.0593em;
-        }
+	&--large {
+		min-width: 150px;
+		min-height: 38px;
 
-        @include u.desktop {
-            min-height: 38px;
-        }
-    }
+		@include u.tablet {
+			font-size: 0.875rem;
+			line-height: 1.2857;
+			letter-spacing: 0.0593em;
+		}
+	}
+
+	&--hero {
+		@include u.tablet {
+			min-height: 36px;
+			font-size: 0.875rem;
+			line-height: 1.286;
+			letter-spacing: 0.0593em;
+		}
+
+		@include u.desktop {
+			min-height: 38px;
+		}
+	}
 }
