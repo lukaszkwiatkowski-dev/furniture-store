@@ -29,6 +29,10 @@
 		@include u.tablet {
 			line-height: 1.4;
 		}
+
+		@include u.desktop {
+			font-size: 1.125rem;
+		}
 	}
 
 	&__description {
@@ -40,6 +44,10 @@
 		@include u.tablet {
 			line-height: 1.4;
 			letter-spacing: 0.0333em;
+		}
+
+		@include u.desktop {
+			letter-spacing: 0.0286em;
 		}
 	}
 }
