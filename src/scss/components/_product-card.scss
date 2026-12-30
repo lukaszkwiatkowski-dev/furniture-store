@@ -9,6 +9,10 @@
 		gap: 7px;
 	}
 
+	@include u.desktop {
+        gap: 10px;
+    }
+
 	&__image {
 		width: 100%;
 	}
@@ -21,6 +25,10 @@
 		@include u.tablet {
 			gap: 3px;
 		}
+
+		@include u.desktop {
+            gap: u.$spacing-4;
+        }
 	}
 
 	&__name {
@@ -28,6 +36,11 @@
 		line-height: 1.6;
 		letter-spacing: 0.055em;
 		color: u.$color-primary;
+
+		@include u.desktop {
+            font-size: 0.9375rem;
+            letter-spacing: 0.0553em;
+        }
 	}
 
 	&__price {
@@ -36,5 +49,9 @@
 		line-height: 1.2;
 		letter-spacing: 0.012em;
 		color: u.$color-primary;
+
+		@include u.desktop {
+            font-size: 0.875rem;
+        }
 	}
 }

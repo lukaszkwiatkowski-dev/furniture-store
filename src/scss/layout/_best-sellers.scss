@@ -7,6 +7,10 @@
 		padding-top: 53px;
 	}
 
+	@include u.desktop {
+		padding-top: 70px;
+	}
+
 	&__list {
 		display: flex;
 		gap: 9px;
@@ -20,11 +24,23 @@
 			padding-inline: u.$spacing-16;
 		}
 
+		@include u.desktop {
+			gap: u.$spacing-16;
+			margin-top: 40px;
+			padding-inline: u.$spacing-20;
+			max-width: u.$container-max-width;
+			margin-inline: auto;
+		}
+
 		.product-card {
 			flex: 0 0 196px;
 
 			@include u.tablet {
 				flex-basis: 252px;
+			}
+
+			@include u.desktop {
+				flex-basis: 353px;
 			}
 		}
 	}
