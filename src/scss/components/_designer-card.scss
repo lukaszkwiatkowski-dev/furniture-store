@@ -12,8 +12,17 @@
 		padding: u.$spacing-24;
 	}
 
+	@include u.desktop {
+		gap: 28px;
+	}
+
 	picture {
 		flex-shrink: 0;
+
+		@include u.desktop {
+			flex-basis: 52%;
+			min-width: 0;
+		}
 	}
 
 	&__image {
@@ -21,6 +30,10 @@
 
 		@include u.tablet {
 			width: 240px;
+		}
+
+		@include u.desktop {
+			width: 100%;
 		}
 	}
 
@@ -32,6 +45,11 @@
 		@include u.tablet {
 			align-self: flex-end;
 			margin-bottom: 37px;
+		}
+
+		@include u.desktop {
+			min-width: 0;
+			margin-bottom: 39px;
 		}
 	}
 
@@ -45,6 +63,11 @@
 			line-height: 1.4;
 			letter-spacing: 0.0333em;
 		}
+
+		@include u.desktop {
+			font-size: 0.875rem;
+			letter-spacing: 0.0286em;
+		}
 	}
 
 	&__name {
@@ -54,6 +77,11 @@
 
 		@include u.tablet {
 			font-size: u.$font-size-2xl;
+		}
+
+		@include u.desktop {
+			font-size: 2.5rem;
+			line-height: 1.2;
 		}
 	}
 }
