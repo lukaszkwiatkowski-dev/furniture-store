@@ -34,7 +34,7 @@
 		min-height: 38px;
 
 		@include u.tablet {
-			font-size: 0.875rem;
+			font-size: u.$font-size-md;
 			line-height: 1.2857;
 			letter-spacing: 0.0593em;
 		}
@@ -43,7 +43,7 @@
 	&--hero {
 		@include u.tablet {
 			min-height: 36px;
-			font-size: 0.875rem;
+			font-size: u.$font-size-md;
 			line-height: 1.286;
 			letter-spacing: 0.0593em;
 		}

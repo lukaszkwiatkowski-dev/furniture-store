@@ -32,7 +32,7 @@
 
 	&__title {
 		font-family: u.$font-secondary;
-		font-size: 0.875rem;
+		font-size: u.$font-size-md;
 		font-weight: u.$font-weight-semibold;
 		line-height: 1.2;
 		color: u.$color-primary;
@@ -58,6 +58,7 @@
 		}
 
 		@include u.desktop {
+			font-size: u.$font-size-md;
 			letter-spacing: 0.0286em;
 		}
 	}

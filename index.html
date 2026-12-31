@@ -7,6 +7,8 @@
     <title>Elm&amp;Oak — Furniture Store</title>
     <meta name="description"
         content="Discover modern furniture, timeless designs and inspiring interiors for your home.">
+    <link rel="preload" as="image" href="./src/assets/images/hero/mobile-img/hero-mobile.webp"
+        media="(max-width: 599px)" fetchpriority="high">
     <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 
@@ -66,11 +68,11 @@
                     <li class="category-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/categories/armchairs-desktop.webp">
+                                srcset="./src/assets/images/categories/desktop-img/armchairs-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/categories/armchairs-tablet.webp">
-                            <img class="category-card__image" src="./src/assets/images/categories/armchairs-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/categories/tablet-img/armchairs-tablet.webp">
+                            <img class="category-card__image"
+                                src="./src/assets/images/categories/mobile-img/armchairs-mobile.webp" alt="">
                         </picture>
                         <p class="category-card__title">Armchairs</p>
                     </li>
@@ -78,11 +80,11 @@
                     <li class="category-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/categories/tables-desktop.webp">
+                                srcset="./src/assets/images/categories/desktop-img/tables-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/categories/tables-tablet.webp">
-                            <img class="category-card__image" src="./src/assets/images/categories/tables-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/categories/tablet-img/tables-tablet.webp">
+                            <img class="category-card__image"
+                                src="./src/assets/images/categories/mobile-img/tables-mobile.webp" alt="">
                         </picture>
                         <p class="category-card__title">Tables</p>
                     </li>
@@ -90,11 +92,11 @@
                     <li class="category-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/categories/sofas-desktop.webp">
+                                srcset="./src/assets/images/categories/desktop-img/sofas-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/categories/sofas-tablet.webp">
-                            <img class="category-card__image" src="./src/assets/images/categories/sofas-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/categories/tablet-img/sofas-tablet.webp">
+                            <img class="category-card__image"
+                                src="./src/assets/images/categories/mobile-img/sofas-mobile.webp" alt="">
                         </picture>
                         <p class="category-card__title">Sofas</p>
                     </li>
@@ -102,11 +104,11 @@
                     <li class="category-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/categories/lamps-desktop.webp">
+                                srcset="./src/assets/images/categories/desktop-img/lamps-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/categories/lamps-tablet.webp">
-                            <img class="category-card__image" src="./src/assets/images/categories/lamps-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/categories/tablet-img/lamps-tablet.webp">
+                            <img class="category-card__image"
+                                src="./src/assets/images/categories/mobile-img/lamps-mobile.webp" alt="">
                         </picture>
                         <p class="category-card__title">Lamps</p>
                     </li>
@@ -124,12 +126,12 @@
             <div class="feature-section__inner container">
                 <picture>
                     <source media="(min-width: 1024px)"
-                        srcset="./src/assets/images/new-release/zenith-rise-stool-desktop.webp">
+                        srcset="./src/assets/images/new-release/desktop-img/zenith-rise-stool-desktop.webp">
                     <source media="(min-width: 600px)"
-                        srcset="./src/assets/images/new-release/zenith-rise-stool-tablet.webp">
+                        srcset="./src/assets/images/new-release/tablet-img/zenith-rise-stool-tablet.webp">
                     <img class="feature-section__image"
-                        src="./src/assets/images/new-release/zenith-rise-stool-mobile.webp"
-                        alt="White chair with wooden legs next to a woven basket">
+                        src="./src/assets/images/new-release/mobile-img/zenith-rise-stool-mobile.webp"
+                        alt="White chair with wooden legs next to a woven basket" loading="lazy">
                 </picture>
                 <div class="feature-section__content">
                     <div class="feature-section__heading">
@@ -154,11 +156,13 @@
 
             <div class="inspired-spaces__visual">
                 <picture>
+                    <source media="(min-width: 1024px)"
+                        srcset="./src/assets/images/inspired-spaces/desktop-img/inspired-spaces-desktop.webp">
                     <source media="(min-width: 600px)"
-                        srcset="./src/assets/images/inspired-spaces/inspired-spaces-tablet.webp">
+                        srcset="./src/assets/images/inspired-spaces/tablet-img/inspired-spaces-tablet.webp">
                     <img class="inspired-spaces__image"
-                        src="./src/assets/images/inspired-spaces/inspired-spaces-mobile.webp"
-                        alt="Dining room with green chairs, a dining table and plants">
+                        src="./src/assets/images/inspired-spaces/mobile-img/inspired-spaces-mobile.webp"
+                        alt="Dining room with green chairs, a dining table and plants" loading="lazy">
                 </picture>
                 <span class="inspired-spaces__dot inspired-spaces__dot--1" aria-hidden="true"></span>
                 <span class="inspired-spaces__dot inspired-spaces__dot--2" aria-hidden="true"></span>
@@ -169,10 +173,13 @@
         <section class="visit-us feature-section">
             <div class="feature-section__inner container">
                 <picture>
-                    <source media="(min-width: 1024px)" srcset="./src/assets/images/visit-us/visit-us-desktop.webp">
-                    <source media="(min-width: 600px)" srcset="./src/assets/images/visit-us/visit-us-tablet.webp">
-                    <img class="feature-section__image" src="./src/assets/images/visit-us/visit-us-mobile.webp"
-                        alt="Interior of a furniture store with a wooden staircase">
+                    <source media="(min-width: 1024px)"
+                        srcset="./src/assets/images/visit-us/desktop-img/visit-us-desktop.webp">
+                    <source media="(min-width: 600px)"
+                        srcset="./src/assets/images/visit-us/tablet-img/visit-us-tablet.webp">
+                    <img class="feature-section__image"
+                        src="./src/assets/images/visit-us/mobile-img/visit-us-mobile.webp"
+                        alt="Interior of a furniture store with a wooden staircase" loading="lazy">
                 </picture>
 
                 <div class="feature-section__content">
@@ -193,7 +200,7 @@
                 </div>
             </div>
         </section>
-        <section class="best-sellers">
+        <section class="best-sellers" id="best-sellers">
             <div class="container">
                 <h2 class="section-title">Our Best-Sellers</h2>
             </div>
@@ -202,12 +209,13 @@
                 <li class="product-card">
                     <picture>
                         <source media="(min-width: 1024px)"
-                            srcset="./src/assets/images/best-sellers/culina-shelf-desktop.webp">
+                            srcset="./src/assets/images/best-sellers/desktop-img/culina-shelf-desktop.webp">
                         <source media="(min-width: 600px)"
-                            srcset="./src/assets/images/best-sellers/culina-shelf-tablet.webp">
+                            srcset="./src/assets/images/best-sellers/tablet-img/culina-shelf-tablet.webp">
 
-                        <img class="product-card__image" src="./src/assets/images/best-sellers/culina-shelf-mobile.webp"
-                            alt="Wooden shelves with ceramic dishes">
+                        <img class="product-card__image"
+                            src="./src/assets/images/best-sellers/mobile-img/culina-shelf-mobile.webp"
+                            alt="Wooden shelves with ceramic dishes" loading="lazy">
                     </picture>
 
                     <div class="product-card__info">
@@ -219,13 +227,13 @@
                 <li class="product-card">
                     <picture>
                         <source media="(min-width: 1024px)"
-                            srcset="./src/assets/images/best-sellers/papercraft-blossom-desktop.webp">
+                            srcset="./src/assets/images/best-sellers/desktop-img/papercraft-blossom-desktop.webp">
                         <source media="(min-width: 600px)"
-                            srcset="./src/assets/images/best-sellers/papercraft-blossom-tablet.webp">
+                            srcset="./src/assets/images/best-sellers/tablet-img/papercraft-blossom-tablet.webp">
 
                         <img class="product-card__image"
-                            src="./src/assets/images/best-sellers/papercraft-blossom-mobile.webp"
-                            alt="White vase with decorative autumn leaves">
+                            src="./src/assets/images/best-sellers/mobile-img/papercraft-blossom-mobile.webp"
+                            alt="White vase with decorative autumn leaves" loading="lazy">
                     </picture>
 
                     <div class="product-card__info">
@@ -237,13 +245,13 @@
                 <li class="product-card">
                     <picture>
                         <source media="(min-width: 1024px)"
-                            srcset="./src/assets/images/best-sellers/luciena-straw-armchair-desktop.webp">
+                            srcset="./src/assets/images/best-sellers/desktop-img/luciena-straw-armchair-desktop.webp">
                         <source media="(min-width: 600px)"
-                            srcset="./src/assets/images/best-sellers/luciena-straw-armchair-tablet.webp">
+                            srcset="./src/assets/images/best-sellers/tablet-img/luciena-straw-armchair-tablet.webp">
 
                         <img class="product-card__image"
-                            src="./src/assets/images/best-sellers/luciena-straw-armchair-mobile.webp"
-                            alt="Yellow swivel chair surrounded by plants">
+                            src="./src/assets/images/best-sellers/mobile-img/luciena-straw-armchair-mobile.webp"
+                            alt="Yellow swivel chair surrounded by plants" loading="lazy">
                     </picture>
 
                     <div class="product-card__info">
@@ -255,13 +263,13 @@
                 <li class="product-card">
                     <picture>
                         <source media="(min-width: 1024px)"
-                            srcset="./src/assets/images/best-sellers/sleekform-chair-desktop.webp">
+                            srcset="./src/assets/images/best-sellers/desktop-img/sleekform-chair-desktop.webp">
                         <source media="(min-width: 600px)"
-                            srcset="./src/assets/images/best-sellers/sleekform-chair-tablet.webp">
+                            srcset="./src/assets/images/best-sellers/tablet-img/sleekform-chair-tablet.webp">
 
                         <img class="product-card__image"
-                            src="./src/assets/images/best-sellers/sleekform-chair-mobile.webp"
-                            alt="Black chair with a curved open backrest">
+                            src="./src/assets/images/best-sellers/mobile-img/sleekform-chair-mobile.webp"
+                            alt="Black chair with a curved open backrest" loading="lazy">
                     </picture>
 
                     <div class="product-card__info">
@@ -288,12 +296,12 @@
                     <article class="article-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/articles-img/wooden-dining-table-desktop.webp">
+                                srcset="./src/assets/images/articles-img/desktop-img/wooden-dining-table-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/articles-img/wooden-dining-table-tablet.webp">
+                                srcset="./src/assets/images/articles-img/tablet-img/wooden-dining-table-tablet.webp">
                             <img class="article-card__image"
-                                src="./src/assets/images/articles-img/wooden-dining-table-mobile.webp"
-                                alt="Long wooden dining table surrounded by chairs">
+                                src="./src/assets/images/articles-img/mobile-img/wooden-dining-table-mobile.webp"
+                                alt="Long wooden dining table surrounded by chairs" loading="lazy">
                         </picture>
                         <div class="article-card__content">
                             <h3 class="article-card__title">
@@ -310,12 +318,12 @@
                     <article class="article-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/articles-img/lounge-chair-desktop.webp">
+                                srcset="./src/assets/images/articles-img/desktop-img/lounge-chair-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/articles-img/lounge-chair-tablet.webp">
+                                srcset="./src/assets/images/articles-img/tablet-img/lounge-chair-tablet.webp">
                             <img class="article-card__image"
-                                src="./src/assets/images/articles-img/lounge-chair-mobile.webp"
-                                alt="Woman relaxing in a wooden lounge chair">
+                                src="./src/assets/images/articles-img/mobile-img/lounge-chair-mobile.webp"
+                                alt="Woman relaxing in a wooden lounge chair" loading="lazy">
                         </picture>
                         <div class="article-card__content">
                             <h3 class="article-card__title">
@@ -333,12 +341,12 @@
                     <article class="article-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/articles-img/modern-kitchen-desktop.webp">
+                                srcset="./src/assets/images/articles-img/desktop-img/modern-kitchen-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/articles-img/modern-kitchen-tablet.webp">
+                                srcset="./src/assets/images/articles-img/tablet-img/modern-kitchen-tablet.webp">
                             <img class="article-card__image"
-                                src="./src/assets/images/articles-img/modern-kitchen-mobile.webp"
-                                alt="Modern Scandinavian-style kitchen and dining area">
+                                src="./src/assets/images/articles-img/mobile-img/modern-kitchen-mobile.webp"
+                                alt="Modern Scandinavian-style kitchen and dining area" loading="lazy">
                         </picture>
                         <div class="article-card__content">
                             <h3 class="article-card__title">
@@ -356,12 +364,12 @@
                     <article class="article-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/articles-img/sunroom-hammock-desktop.webp">
+                                srcset="./src/assets/images/articles-img/desktop-img/sunroom-hammock-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/articles-img/sunroom-hammock-tablet.webp">
+                                srcset="./src/assets/images/articles-img/tablet-img/sunroom-hammock-tablet.webp">
                             <img class="article-card__image"
-                                src="./src/assets/images/articles-img/sunroom-hammock-mobile.webp"
-                                alt="Sunroom with a hammock and wooden chairs">
+                                src="./src/assets/images/articles-img/mobile-img/sunroom-hammock-mobile.webp"
+                                alt="Sunroom with a hammock and wooden chairs" loading="lazy">
                         </picture>
                         <div class="article-card__content">
                             <h3 class="article-card__title">
@@ -386,11 +394,12 @@
                     <li class="designer-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/designers/laura-smith-desktop.webp">
+                                srcset="./src/assets/images/designers/desktop-img/laura-smith-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/designers/laura-smith-tablet.webp">
+                                srcset="./src/assets/images/designers/tablet-img/laura-smith-tablet.webp">
                             <img class="designer-card__image"
-                                src="./src/assets/images/designers/laura-smith-mobile.webp" alt="">
+                                src="./src/assets/images/designers/mobile-img/laura-smith-mobile.webp" alt=""
+                                loading="lazy">
                         </picture>
                         <div class="designer-card__content">
                             <p class="designer-card__label">DESIGNED BY</p>
@@ -401,11 +410,12 @@
                     <li class="designer-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/designers/richard-white-desktop.webp">
+                                srcset="./src/assets/images/designers/desktop-img/richard-white-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/designers/richard-white-tablet.webp">
+                                srcset="./src/assets/images/designers/tablet-img/richard-white-tablet.webp">
                             <img class="designer-card__image"
-                                src="./src/assets/images/designers/richard-white-mobile.webp" alt="">
+                                src="./src/assets/images/designers/mobile-img/richard-white-mobile.webp" alt=""
+                                loading="lazy">
                         </picture>
                         <div class="designer-card__content">
                             <p class="designer-card__label">DESIGNED BY</p>
@@ -416,11 +426,12 @@
                     <li class="designer-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/designers/megan-hill-desktop.webp">
+                                srcset="./src/assets/images/designers/desktop-img/megan-hill-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/designers/megan-hill-tablet.webp">
-                            <img class="designer-card__image" src="./src/assets/images/designers/megan-hill-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/designers/tablet-img/megan-hill-tablet.webp">
+                            <img class="designer-card__image"
+                                src="./src/assets/images/designers/mobile-img/megan-hill-mobile.webp" alt=""
+                                loading="lazy">
                         </picture>
                         <div class="designer-card__content">
                             <p class="designer-card__label">DESIGNED BY</p>
@@ -431,11 +442,12 @@
                     <li class="designer-card">
                         <picture>
                             <source media="(min-width: 1024px)"
-                                srcset="./src/assets/images/designers/chris-wood-desktop.webp">
+                                srcset="./src/assets/images/designers/desktop-img/chris-wood-desktop.webp">
                             <source media="(min-width: 600px)"
-                                srcset="./src/assets/images/designers/chris-wood-tablet.webp">
-                            <img class="designer-card__image" src="./src/assets/images/designers/chris-wood-mobile.webp"
-                                alt="">
+                                srcset="./src/assets/images/designers/tablet-img/chris-wood-tablet.webp">
+                            <img class="designer-card__image"
+                                src="./src/assets/images/designers/mobile-img/chris-wood-mobile.webp" alt=""
+                                loading="lazy">
                         </picture>
                         <div class="designer-card__content">
                             <p class="designer-card__label">DESIGNED BY</p>

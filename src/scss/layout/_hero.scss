@@ -4,7 +4,7 @@
     position: relative;
     width: 100%;
     min-height: 216px;
-    background-image: url('../../assets/images/hero/hero-mobile.webp');
+    background-image: url('../../assets/images/hero/mobile-img/hero-mobile.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -13,12 +13,12 @@
 
     @include u.tablet {
         min-height: 380px;
-        background-image: url('../../assets/images/hero/hero-tablet.webp');
+        background-image: url('../../assets/images/hero/tablet-img/hero-tablet.webp');
     }
 
     @include u.desktop {
         min-height: 606px;
-        background-image: url('../../assets/images/hero/hero-desktop.webp');
+        background-image: url('../../assets/images/hero/desktop-img/hero-desktop.webp');
     }
 
     &::before {

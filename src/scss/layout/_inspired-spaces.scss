@@ -1,143 +1,143 @@
 @use '../utilities' as u;
 
 .inspired-spaces {
-    padding-top: u.$spacing-32;
+	padding-top: u.$spacing-32;
 
-    @include u.tablet {
-        padding-top: 50px;
+	@include u.tablet {
+		padding-top: 50px;
 
-        .section-title {
-            font-size: 1.75rem;
-        }
-    }
+		.section-title {
+			font-size: 1.75rem;
+		}
+	}
 
-    @include u.desktop {
-        padding-top: 70px;
+	@include u.desktop {
+		padding-top: 70px;
 
-        .section-title {
-            font-size: 2.5rem;
-        }
-    }
+		.section-title {
+			font-size: 2.5rem;
+		}
+	}
 
-    &__discover {
-        display: none;
+	&__discover {
+		display: none;
 
-        @include u.tablet {
-            display: block;
-            width: fit-content;
-            margin-inline: auto;
-            margin-top: 10px;
-            font-size: 0.875rem;
-            line-height: 1.2857;
-            letter-spacing: 0.0593em;
-            color: u.$color-primary;
+		@include u.tablet {
+			display: block;
+			width: fit-content;
+			margin-inline: auto;
+			margin-top: 10px;
+			font-size: u.$font-size-md;
+			line-height: 1.2857;
+			letter-spacing: 0.0593em;
+			color: u.$color-primary;
 
-            &::after {
-                content: '';
-                display: block;
-                width: 100%;
-                height: 1px;
-                margin-top: u.$spacing-4;
-                background-color: currentColor;
-            }
-        }
+			&::after {
+				content: '';
+				display: block;
+				width: 100%;
+				height: 1px;
+				margin-top: u.$spacing-4;
+				background-color: currentColor;
+			}
+		}
 
-        @include u.desktop {
-            margin-top: u.$spacing-24;
-        }
-    }
+		@include u.desktop {
+			margin-top: u.$spacing-24;
+		}
+	}
 
-    &__visual {
-        position: relative;
-        margin-top: 24px;
+	&__visual {
+		position: relative;
+		margin-top: 24px;
 
-        @include u.tablet {
-            margin-top: u.$spacing-32;
-            margin-inline: u.$spacing-20;
-        }
+		@include u.tablet {
+			margin-top: u.$spacing-32;
+			margin-inline: u.$spacing-20;
+		}
 
-        @include u.desktop {
-            width: calc(100% - 40px);
-            max-width: 1326px;
-            margin-inline: auto;
-            margin-top: 40px;
-        }
-    }
+		@include u.desktop {
+			width: calc(100% - 40px);
+			max-width: 1326px;
+			margin-inline: auto;
+			margin-top: 40px;
+		}
+	}
 
-    &__image {
-        width: 100%;
-    }
+	&__image {
+		width: 100%;
+	}
 
-    &__dot {
-        position: absolute;
-        width: 8px;
-        height: 8px;
-        background-color: u.$color-white;
-        border-radius: 50%;
+	&__dot {
+		position: absolute;
+		width: 8px;
+		height: 8px;
+		background-color: u.$color-white;
+		border-radius: 50%;
 
-        @include u.tablet {
-            width: u.$spacing-12;
-            height: u.$spacing-12;
-        }
+		@include u.tablet {
+			width: u.$spacing-12;
+			height: u.$spacing-12;
+		}
 
-        &--1 {
-            top: 19.55%;
-            left: 25%;
+		&--1 {
+			top: 19.55%;
+			left: 25%;
 
-            @include u.tablet {
-                top: 20.94%;
-                left: 26.25%;
-            }
+			@include u.tablet {
+				top: 20.94%;
+				left: 26.25%;
+			}
 
-            @include u.desktop {
-                top: 21.87%;
-                left: 25.72%;
-            }
-        }
+			@include u.desktop {
+				top: 21.87%;
+				left: 25.72%;
+			}
+		}
 
-        &--2 {
-            top: 23.18%;
-            left: 64.06%;
+		&--2 {
+			top: 23.18%;
+			left: 64.06%;
 
-            @include u.tablet {
-                top: 19.06%;
-                left: 62.68%;
-            }
+			@include u.tablet {
+				top: 19.06%;
+				left: 62.68%;
+			}
 
-            @include u.desktop {
-                top: 18.25%;
-                left: 62.75%;
-            }
-        }
+			@include u.desktop {
+				top: 18.25%;
+				left: 62.75%;
+			}
+		}
 
-        &--3 {
-            top: 73.18%;
-            left: 23.44%;
+		&--3 {
+			top: 73.18%;
+			left: 23.44%;
 
-            @include u.tablet {
-                top: 70.31%;
-                left: 22.86%;
-            }
+			@include u.tablet {
+				top: 70.31%;
+				left: 22.86%;
+			}
 
-            @include u.desktop {
-                top: 68.17%;
-                left: 22.85%;
-            }
-        }
+			@include u.desktop {
+				top: 68.17%;
+				left: 22.85%;
+			}
+		}
 
-        &--4 {
-            top: 75.45%;
-            left: 16.88%;
+		&--4 {
+			top: 75.45%;
+			left: 16.88%;
 
-            @include u.tablet {
-                top: 74.06%;
-                left: 16.96%;
-            }
+			@include u.tablet {
+				top: 74.06%;
+				left: 16.96%;
+			}
 
-            @include u.desktop {
-                top: 76.47%;
-                left: 18.10%;
-            }
-        }
-    }
+			@include u.desktop {
+				top: 76.47%;
+				left: 18.1%;
+			}
+		}
+	}
 }

@@ -62,7 +62,7 @@
 		color: u.$color-primary;
 
 		@include u.desktop {
-			font-size: 0.875rem;
+			font-size: u.$font-size-md;
 		}
 	}
 }

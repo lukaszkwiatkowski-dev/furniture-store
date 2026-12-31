@@ -34,7 +34,7 @@
 	@include u.desktop {
 		margin-top: 0;
 		padding-block: u.$spacing-24 u.$spacing-32;
-		font-size: 0.875rem;
+		font-size: u.$font-size-md;
 		letter-spacing: 0.0286em;
 
 		.container {
@@ -76,6 +76,12 @@
 	&__heading {
 		font-family: inherit;
 		font-size: inherit;
+	}
+
+	&__link {
+		display: inline-flex;
+		align-items: center;
+		min-height: 24px;
 	}
 
 	&__socials {
