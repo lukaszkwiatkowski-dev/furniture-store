@@ -5,6 +5,10 @@
 Elm&Oak is a responsive furniture store landing page based on a Figma design.
 The project was built using HTML and SCSS with Vite, without JavaScript.
 
+## Live Demo
+
+[View live website](https://lukaszkwiatkowski-dev.github.io/furniture-store/)
+
 ## Preview
 
 ### Desktop — 1366px
@@ -77,11 +81,11 @@ npm run preview
 
 ## Lighthouse
 
-Local Lighthouse test results:
+GitHub Pages Lighthouse test results:
 
 | Category | Mobile | Desktop |
 | --- | --- | --- |
-| Performance | 71–98 | 95 |
+| Performance | 93 | 98 |
 | Accessibility | 100 | 100 |
 | Best Practices | 100 | 100 |
 | SEO | 100 | 100 |
